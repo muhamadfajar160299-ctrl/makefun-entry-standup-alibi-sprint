@@ -1,5 +1,7 @@
 # Standup Alibi Sprint
 
+make.fun entry for [Standup Alibi Sprint](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101).
+
 make.fun entry: the funniest one-line excuse for missing the morning
 standup (180 characters at most).
 
